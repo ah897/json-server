@@ -1,0 +1,15 @@
+{
+  "menu": [
+    {
+      "id": 1,
+      "name": "Margherita Pizza",
+      "price": 10.99,
+      "prepTime": 15,
+      "image": "https://via.placeholder.com/300x200/FF0000/FFFFFF?text=Margherita+Pizza",
+      "description": "Classic pizza with tomato sauce and mozzarella"
+    }
+  ],
+  "orders": [],
+  "employees": [],
+  "inventory": []
+}
